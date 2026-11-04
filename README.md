@@ -1,5 +1,7 @@
 # bee-fsrs
 
+[![Discord](https://img.shields.io/discord/754001738184392704?logo=discord&label=Discord)](https://discord.skerritt.blog)
+
 FSRS spaced-repetition memory mathematics for the JVM, in Kotlin.
 
 Dependency-free apart from the Kotlin stdlib, with no clock and no I/O. Elapsed time is
